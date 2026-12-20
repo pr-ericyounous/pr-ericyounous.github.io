@@ -32,7 +32,7 @@ h3{font-size:calc(26px*var(--s));line-height:1.25;color:var(--acc);margin:44px 0
 .ar{font-family:Amiri,"Traditional Arabic",serif;font-size:calc(36px*var(--s));line-height:2.05;direction:rtl;text-align:right;margin:18px 0}
 .ar.c{background:var(--tint);border-radius:10px;padding:10px 20px}
 .ar.eq{text-align:center;font-weight:700;margin:0}
-ul.fr{margin:14px 0 22px;padding-left:1.1em}
+ul.fr,ol.fr{margin:14px 0 22px;padding-left:1.1em}
 .fr li{margin:7px 0}.fr li::marker{color:var(--acc)}
 .fr ul{padding-left:1.1em;margin:4px 0}.fr ul li::marker{content:"– "}
 .fr b{color:var(--acc)}
@@ -46,14 +46,28 @@ ul.fr{margin:14px 0 22px;padding-left:1.1em}
 .zoom button{width:56px;height:56px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--acc);font:700 20px "Atkinson Hyperlegible",sans-serif;box-shadow:0 2px 10px rgba(0,0,0,.15);cursor:pointer}
 button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+ol.fr{padding-left:1.4em}ol.fr li::marker{font-weight:700}
 </style>
 </head>
 <body>
-<nav aria-label="Parties"><a href="#intro">Intro</a><a href="#i1">Science</a><a href="#i2">Spiritualité</a><a href="#i3">Les deux</a><a href="#p1">1 Baqiyou</a><a href="#p2">2 Mihna</a><a href="#c1">Al-Ma'moun</a><a href="#c2">Al-Mou'tasim</a><a href="#p3">3 Torture</a><a href="#ah">Abou Haytham</a><a href="#fouet">Fouet</a><a href="#c3">Al-Wathiq</a><a href="#p4">4 Mendiant</a><a href="#c4">Délivrance</a><a href="#fin">Conclusion</a></nav>
+<nav aria-label="Parties"><a href="#intro">Personnages</a><a href="#sortes">3 sortes</a><a href="#i1">Science</a><a href="#i2">Spiritualité</a><a href="#i3">Les deux</a><a href="#p1">1 Baqiyou</a><a href="#p2">2 Mihna</a><a href="#c1">Al-Ma'moun</a><a href="#c2">Al-Mou'tasim</a><a href="#p3">3 Torture</a><a href="#ah">Abou Haytham</a><a href="#fouet">Fouet</a><a href="#c3">Al-Wathiq</a><a href="#p4">4 Mendiant</a><a href="#c4">Délivrance</a><a href="#fin">Conclusion</a></nav>
 <main>
 <section id="intro">
 <h1>حُبُّ الْحَقِّ وَأَهْلِهِ</h1>
-<p class="sub">Les gens sont de 3 sortes avec la connaissance</p>
+<h3 id="perso">Une histoire, 8 personnages</h3>
+<p class="lead">On va vous raconter une histoire. Voici ceux que vous allez y rencontrer :</p>
+<ul class="fr"><li><b>L'imam Ahmed ibn Hanbal</b> : le grand savant de Bagdad <span class="a">أَحْمَدُ بْنُ حَنْبَلٍ</span></li>
+<li><b>Baqiyou ibn Makhlad</b> : l'étudiant venu d'Andalousie, à pied <span class="a">بَقِيُّ بْنُ مَخْلَدٍ</span></li>
+<li><b>Muhammad ibn Nouh</b> : le jeune compagnon d'épreuve de l'imam <span class="a">مُحَمَّدُ بْنُ نُوحٍ</span></li>
+<li><b>Abou Haytham al-'Ayyar</b> : un voleur, et une seule phrase <span class="a">أَبُو الْهَيْثَمِ الْعَيَّارُ</span></li></ul>
+<p class="lead">Et 4 califes, qui se succèdent :</p>
+<ol class="fr"><li><b>Al-Ma'moun</b> <span class="a">الْمَأْمُونُ</span></li>
+<li><b>Al-Mou'tasim</b>, son frère <span class="a">الْمُعْتَصِمُ</span></li>
+<li><b>Al-Wathiq</b>, fils d'Al-Mou'tasim <span class="a">الْوَاثِقُ</span></li>
+<li><b>Al-Moutawakkil</b>, frère d'Al-Wathiq <span class="a">الْمُتَوَكِّلُ</span></li></ol>
+<p class="go">Mais avant l'histoire, une question : quelle est notre relation avec la connaissance ?</p>
+
+<h2 id="sortes"><span class="fh">Les gens sont de 3 sortes avec la connaissance</span></h2>
 
 <h3 id="i1">1) Science sans spiritualité</h3>
 <p class="ar eq">الْعِلْمُ = الْمَعْرِفَةُ</p>
@@ -321,7 +335,11 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset
 }
 </script>
 <script>
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+if ('serviceWorker' in navigator) {
+  // une nouvelle version s'affiche d'elle-meme des qu'elle est enregistree
+  if (navigator.serviceWorker.controller) navigator.serviceWorker.addEventListener('controllerchange', () => location.reload());
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}
 // garde l'écran allumé pendant le Dars, si la tablette le permet
 const awake = () => { if (document.visibilityState === 'visible' && navigator.wakeLock) navigator.wakeLock.request('screen').catch(() => {}); };
 document.addEventListener('visibilitychange', awake);
