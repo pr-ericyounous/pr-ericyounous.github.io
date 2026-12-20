@@ -15,11 +15,12 @@
 :root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#151515,#f1efea);--mute:light-dark(#555,#b8b4ac);--acc:light-dark(#7d1d2c,#f0a5b0);--tint:light-dark(#f6f1e7,#1e1b16);--line:light-dark(#e4dfd4,#2e2a24);--s:1}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+html{scroll-padding-top:calc(var(--nav,64px) + 12px);-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:calc(24px*var(--s))/1.45 "Atkinson Hyperlegible",Amiri,system-ui,sans-serif;overflow-x:clip}
 main{max-width:1100px;margin:0 auto;padding:24px max(4vw,16px) 140px}
-nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:6px;overflow-x:auto;padding:max(8px,env(safe-area-inset-top,0px)) max(4vw,16px) 8px}
-nav a{flex:none;color:var(--acc);text-decoration:none;font-size:17px;font-weight:700;padding:9px 14px;border:1px solid var(--line);border-radius:22px;min-height:44px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px;padding:max(8px,env(safe-area-inset-top,0px)) max(2vw,10px) 8px}
+nav a{flex:1 1 auto;text-align:center;white-space:nowrap;color:var(--acc);text-decoration:none;font-size:16px;line-height:24px;font-weight:700;padding:9px 8px;border:1px solid var(--line);border-radius:12px;min-height:44px}
+@media(max-width:600px){nav{gap:4px}nav a{font-size:14px;padding:6px 4px;min-height:38px}}
 nav a[aria-current=true]{background:var(--acc);color:var(--bg);border-color:var(--acc)}
 h1{font:700 calc(56px*var(--s))/1.6 Amiri,serif;text-align:center;color:var(--acc);margin:24px 0 0;direction:rtl}
 .sub{text-align:center;font-weight:700;font-size:calc(26px*var(--s));margin:0 0 30px}
@@ -36,7 +37,7 @@ ul.fr,ol.fr{margin:14px 0 22px;padding-left:1.1em}
 .fr li{margin:7px 0}.fr li::marker{color:var(--acc)}
 .fr ul{padding-left:1.1em;margin:4px 0}.fr ul li::marker{content:"– "}
 .fr b{color:var(--acc)}
-.a{font-family:Amiri,serif;font-size:1.2em}
+.a{white-space:nowrap;font-family:Amiri,serif;font-size:1.2em}
 .sm{font-size:calc(20px*var(--s))}
 .tr{margin:10px 0 24px;padding:4px 0 4px 18px;border-left:4px solid var(--acc);font-style:italic;font-size:calc(22px*var(--s))}
 .tr cite{display:block;font-style:normal;font-size:.75em;color:var(--mute);margin-top:4px}
@@ -50,7 +51,7 @@ ol.fr{padding-left:1.4em}ol.fr li::marker{font-weight:700}
 </style>
 </head>
 <body>
-<nav aria-label="Parties"><a href="#intro">Personnages</a><a href="#sortes">3 sortes</a><a href="#i1">Science</a><a href="#i2">Spiritualité</a><a href="#i3">Les deux</a><a href="#p1">1 Baqiyou</a><a href="#p2">2 Mihna</a><a href="#c1">Al-Ma'moun</a><a href="#c2">Al-Mou'tasim</a><a href="#p3">3 Torture</a><a href="#ah">Abou Haytham</a><a href="#fouet">Fouet</a><a href="#c3">Al-Wathiq</a><a href="#p4">4 Mendiant</a><a href="#c4">Délivrance</a><a href="#fin">Conclusion</a></nav>
+<nav aria-label="Parties"><a href="#intro">Intro</a><a href="#sortes">3 sortes</a><a href="#p1">Baqiyou</a><a href="#p2">Mihna</a><a href="#p3">Torture</a><a href="#ah">Abou Haytham</a><a href="#p4">Mendiant</a><a href="#fin">Fin</a></nav>
 <main>
 <section id="intro">
 <h1>حُبُّ الْحَقِّ وَأَهْلِهِ</h1>
@@ -320,15 +321,17 @@ ol.fr{padding-left:1.4em}ol.fr li::marker{font-weight:700}
   document.getElementById('zm').addEventListener('click', () => zoom(-0.1));
   const links = [...document.querySelectorAll('nav a')];
   const marks = links.map(a => document.getElementById(a.hash.slice(1)));
+  const bar = document.querySelector('nav');
+  const fit = () => root.style.setProperty('--nav', bar.offsetHeight + 'px');
+  addEventListener('resize', fit);
+  fit();
   let on = -1;
   const spot = () => {
     let i = 0;
-    marks.forEach((m, j) => { if (m.getBoundingClientRect().top < 120) i = j; });
+    marks.forEach((m, j) => { if (m.getBoundingClientRect().top < bar.offsetHeight + 60) i = j; });
     if (i === on) return;
     on = i;
     links.forEach((a, j) => a.setAttribute('aria-current', j === i));
-    const n = links[i].parentElement;
-    n.scrollLeft = links[i].offsetLeft - n.clientWidth / 2 + links[i].offsetWidth / 2;
   };
   addEventListener('scroll', spot, { passive: true });
   spot();
