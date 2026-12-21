@@ -1,0 +1,30 @@
+{
+ "name": "Séminaire – Les fondements de la foi : les piliers de l'islam et de la foi",
+ "short_name": "Les fondements de la foi :…",
+ "lang": "fr",
+ "dir": "auto",
+ "start_url": "./seminaire-les-piliers.html",
+ "scope": "./seminaire-les-piliers.html",
+ "id": "./seminaire-les-piliers.html",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#1d4e5f",
+ "icons": [
+  {
+   "src": "../icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "../icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "../icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

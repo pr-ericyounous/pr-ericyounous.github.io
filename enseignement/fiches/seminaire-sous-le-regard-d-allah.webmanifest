@@ -1,0 +1,30 @@
+{
+ "name": "Séminaire – Sous le regard d'Allah",
+ "short_name": "Sous le regard d'Allah",
+ "lang": "fr",
+ "dir": "auto",
+ "start_url": "./seminaire-sous-le-regard-d-allah.html",
+ "scope": "./seminaire-sous-le-regard-d-allah.html",
+ "id": "./seminaire-sous-le-regard-d-allah.html",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#1d4e5f",
+ "icons": [
+  {
+   "src": "../icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "../icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "../icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

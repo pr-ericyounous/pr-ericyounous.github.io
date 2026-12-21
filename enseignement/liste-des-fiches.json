@@ -50,7 +50,7 @@
  {
   "slug": "ayat-al-kursy",
   "title": "Séminaire – Pourquoi lire le Coran ne me change pas ? (Ayat al-Koursi)",
-  "cat": "Séminaires et tafsir",
+  "cat": "Séminaires",
   "desc": "Fiche de séminaire pour tablette (Méthode Médine Plus, janvier 2018) : pourquoi lire le Coran ne me change pas ? La sincérité, la connaissance d'Allah, la certitude, les péchés, appliquer, méditer, se connaître, s'entourer, le tajwid et l'arabe ; puis l'explication mot à mot d'Ayat al-Koursi (Al-Baqara 2:255)."
  },
  {
@@ -86,7 +86,7 @@
  {
   "slug": "de-l-errance-a-la-coherence",
   "title": "Séminaire – De l'errance à la cohérence",
-  "cat": "Séminaires et tafsir",
+  "cat": "Séminaires",
   "desc": "Fiche de séminaire pour tablette sur le jugement de suivre une école de droit musulman (madhhab) : humilité et valeur des savants, définitions (fiqh, charia, jugements, madhhab, moujtahid et ses cinq degrés, mouqallid, fanatisme, degrés d'opinion), les quatre écoles, la compréhension des Salaf, les causes des divergences, les phrases qui prêtent à confusion, les avantages d'une école, comment la choisir, proses et hommage aux quatre imams."
  },
  {
@@ -128,7 +128,7 @@
  {
   "slug": "ghafir-sourate",
   "title": "Tafsir – Sourate Ghafir (Le Pardonneur)",
-  "cat": "Séminaires et tafsir",
+  "cat": "Dars et conférences",
   "desc": "Fiche pour tablette : la sourate Ghafir (40) verset par verset, avec la traduction et tes notes d'explication : les noms d'Allah, le regret des mécréants, Pharaon et Moussa, le croyant de la famille de Pharaon, la victoire des messagers, la fin des négateurs."
  },
  {
@@ -284,7 +284,7 @@
  {
   "slug": "personnalite-des-sahabas",
   "title": "Dars – La personnalité des Compagnons",
-  "cat": "Dars et conférences",
+  "cat": "Séminaires",
   "desc": "Fiche de dars pour tablette sur les caractéristiques de la personnalité des Compagnons : pourquoi la foi ne fleurit pas, le socle moral comme terre fertile, le hadith de l'écume (al-wahn), les six caractéristiques du socle solide (spiritualité, courage, générosité, ascétisme, serment, liens familiaux), la fitra, le courage d'hier et d'aujourd'hui."
  },
  {
@@ -346,5 +346,41 @@
   "title": "Dars – « Nous avons destiné à l'Enfer beaucoup… » (Al-A'raf 7:179)",
   "cat": "Dars et conférences",
   "desc": "Fiche de dars pour tablette sur Al-A'raf 7:179 : des cœurs qui ne comprennent pas, des yeux qui ne voient pas, des oreilles qui n'entendent pas ; l'illusion de la dounia, l'éveil et les étapes du repentir, la volonté d'Allah, les trois sortes de cœurs, l'insouciance (ghafla) choisie."
+ },
+ {
+  "slug": "seminaire-al-kahf",
+  "title": "Séminaire – La caverne du tawhid face à la caverne des ténèbres de nos âmes",
+  "cat": "Séminaires",
+  "desc": "Fiche de séminaire pour tablette sur la sourate Al-Kahf : la méditation coranique, les gens de la caverne, les épreuves de la foi, des richesses, de la science et du pouvoir, leçons pour nos âmes."
+ },
+ {
+  "slug": "seminaire-fatiha",
+  "title": "Séminaire – Ouvrir son cœur à la sourate de l'ouverture",
+  "cat": "Séminaires",
+  "desc": "Fiche de séminaire pour tablette sur la sourate Al-Fatiha : ses mérites, ses noms, l'isti'adha, la basmala, le tafsir verset par verset, ce qu'elle enseigne sur le cœur et la foi."
+ },
+ {
+  "slug": "seminaire-la-vie-des-coeurs",
+  "title": "Séminaire – La vie des cœurs par le dhikr",
+  "cat": "Séminaires",
+  "desc": "Fiche de séminaire pour tablette « La vie des cœurs par le dhikr » : définition et réalité du rappel, ses dimensions (cœur, langue, membres), construire sa relation avec Allah, les formules d'évocation et leurs sens."
+ },
+ {
+  "slug": "seminaire-les-piliers",
+  "title": "Séminaire – Les fondements de la foi : les piliers de l'islam et de la foi",
+  "cat": "Séminaires",
+  "desc": "Fiche de séminaire pour tablette sur les fondements de la foi : les cinq piliers de l'islam, les six piliers de la foi, le tawhid, le chirk majeur et mineur."
+ },
+ {
+  "slug": "seminaire-proximite-d-allah",
+  "title": "Séminaire – En quête de la proximité d'Allah",
+  "cat": "Séminaires",
+  "desc": "Fiche de séminaire pour tablette « En quête de la proximité d'Allah » : état de notre relation avec Allah, la douceur de la foi, l'exemple des Compagnons, les étapes du rapprochement."
+ },
+ {
+  "slug": "seminaire-sous-le-regard-d-allah",
+  "title": "Séminaire – Sous le regard d'Allah",
+  "cat": "Séminaires",
+  "desc": "Fiche de séminaire pour tablette « Sous le regard d'Allah » : les fondements de l'invocation, la demeure du cœur, l'âme et les ténèbres, la vigilance (al-mouraqaba)."
  }
 ]
