@@ -1,0 +1,30 @@
+{
+ "name": "Khotba – Allah protège-t-Il les croyants ? (Gaza)",
+ "short_name": "Allah protège-t-Il les croy…",
+ "lang": "fr",
+ "dir": "auto",
+ "start_url": "./khotba-gaza.html",
+ "scope": "./khotba-gaza.html",
+ "id": "./khotba-gaza.html",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#1d4e5f",
+ "icons": [
+  {
+   "src": "../icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "../icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "../icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

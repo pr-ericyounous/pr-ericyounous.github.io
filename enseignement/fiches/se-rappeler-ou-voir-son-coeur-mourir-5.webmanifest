@@ -1,0 +1,30 @@
+{
+ "name": "Dars – Se rappeler ou voir son cœur mourir (5)",
+ "short_name": "Se rappeler ou voir son cœu…",
+ "lang": "fr",
+ "dir": "auto",
+ "start_url": "./se-rappeler-ou-voir-son-coeur-mourir-5.html",
+ "scope": "./se-rappeler-ou-voir-son-coeur-mourir-5.html",
+ "id": "./se-rappeler-ou-voir-son-coeur-mourir-5.html",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#1d4e5f",
+ "icons": [
+  {
+   "src": "../icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "../icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "../icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

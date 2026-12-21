@@ -1,0 +1,30 @@
+{
+ "name": "Conférence – Apprendre à questionner son âme",
+ "short_name": "Apprendre à questionner son…",
+ "lang": "fr",
+ "dir": "auto",
+ "start_url": "./apprendre-a-questionner-son-ame.html",
+ "scope": "./apprendre-a-questionner-son-ame.html",
+ "id": "./apprendre-a-questionner-son-ame.html",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#1d4e5f",
+ "icons": [
+  {
+   "src": "../icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "../icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "../icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

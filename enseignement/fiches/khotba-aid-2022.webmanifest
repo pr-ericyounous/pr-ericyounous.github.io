@@ -1,0 +1,30 @@
+{
+ "name": "Khotba de l'Aïd al-Adha (2022)",
+ "short_name": "Khotba de l'Aïd al-Adha (20…",
+ "lang": "fr",
+ "dir": "auto",
+ "start_url": "./khotba-aid-2022.html",
+ "scope": "./khotba-aid-2022.html",
+ "id": "./khotba-aid-2022.html",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#1d4e5f",
+ "icons": [
+  {
+   "src": "../icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "../icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "../icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

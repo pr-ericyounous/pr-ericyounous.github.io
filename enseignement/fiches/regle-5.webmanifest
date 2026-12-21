@@ -1,0 +1,30 @@
+{
+ "name": "Vivre par le Coran – Règle 5",
+ "short_name": "Vivre par le Coran – Règle 5",
+ "lang": "fr",
+ "dir": "auto",
+ "start_url": "./regle-5.html",
+ "scope": "./regle-5.html",
+ "id": "./regle-5.html",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#1d4e5f",
+ "icons": [
+  {
+   "src": "../icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "../icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "../icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

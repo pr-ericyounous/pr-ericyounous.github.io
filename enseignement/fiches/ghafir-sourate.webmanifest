@@ -1,0 +1,30 @@
+{
+ "name": "Tafsir – Sourate Ghafir (Le Pardonneur)",
+ "short_name": "Sourate Ghafir (Le Pardonne…",
+ "lang": "fr",
+ "dir": "auto",
+ "start_url": "./ghafir-sourate.html",
+ "scope": "./ghafir-sourate.html",
+ "id": "./ghafir-sourate.html",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#1d4e5f",
+ "icons": [
+  {
+   "src": "../icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "../icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "../icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "name": "Séminaire – De l'errance à la cohérence",
+ "short_name": "De l'errance à la cohérence",
+ "lang": "fr",
+ "dir": "auto",
+ "start_url": "./de-l-errance-a-la-coherence.html",
+ "scope": "./de-l-errance-a-la-coherence.html",
+ "id": "./de-l-errance-a-la-coherence.html",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#1d4e5f",
+ "icons": [
+  {
+   "src": "../icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "../icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "../icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

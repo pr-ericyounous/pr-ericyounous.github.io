@@ -1,0 +1,30 @@
+{
+ "name": "Khotba – Tafsir de sourate Al-Qiyama (1-19)",
+ "short_name": "Tafsir de sourate Al-Qiyama…",
+ "lang": "fr",
+ "dir": "auto",
+ "start_url": "./khotba-tafsir-al-qiyama.html",
+ "scope": "./khotba-tafsir-al-qiyama.html",
+ "id": "./khotba-tafsir-al-qiyama.html",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#1d4e5f",
+ "icons": [
+  {
+   "src": "../icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "../icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "../icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
