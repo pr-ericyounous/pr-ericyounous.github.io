@@ -921,7 +921,7 @@ const ICON_OUT='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strok
 if(canFs){
   const fb=mk('',ICON_IN+'Plein écran',()=>{
     if(fsOn()){(document.exitFullscreen||document.webkitExitFullscreen).call(document)}
-    else{(de.requestFullscreen||de.webkitRequestFullscreen).call(de)}});
+    else{try{const p=(de.requestFullscreen||de.webkitRequestFullscreen).call(de);if(p&&p.catch)p.catch(()=>{if(inFrame)window.open(location.href,'_blank','noopener')})}catch(e){if(inFrame)window.open(location.href,'_blank','noopener')}}});
   const upd=()=>{fb.innerHTML=fsOn()?ICON_OUT+'Quitter':ICON_IN+'Plein écran';setTimeout(()=>dispatchEvent(new Event('resize')),50)};
   document.addEventListener('fullscreenchange',upd);document.addEventListener('webkitfullscreenchange',upd);
 }
