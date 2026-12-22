@@ -55,7 +55,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset
 <body>
 <nav aria-label="Parties"><a href="#intro">Introduction</a><a href="#s1">Introduction</a><a href="#s2">On étudie Allah :…</a><a href="#s3">Les 5 Piliers de l’Islam</a><a href="#s4">إقامة الصلاة2) Accomplir…</a><a href="#s5">3) L&#x27;aumône…</a><a href="#s6">Le montant à partit…</a><a href="#s7">La durée d’une année…</a><a href="#s8">Différents cas de figure…</a><a href="#s9">5- Ar-ramadhan رمضان صوم</a><a href="#s10">Les 6 Piliers de la Foi</a><a href="#s11">Premier pilier : La…</a><a href="#s12">Définition du Tawhid</a><a href="#s13">2) Al Oulouhiya : La…</a><a href="#s14">3) L’unicité dans les…</a><a href="#s15">Deuxième pilier : La Foi…</a><a href="#s16">Ses Buts et les moyens…</a><a href="#s17">3 — La Foi en Ses livres</a><a href="#s18">le Tâghoût</a><a href="#s19">Définition du Tâghoût</a><a href="#s20">Les principaux Tawarit</a><a href="#s21">Un certain nombre de…</a><a href="#s22">Le statut de celui qui…</a><a href="#s23">*Question qui revient…</a><a href="#s24">Trois paroles se…</a><a href="#s25">LE CORAN</a><a href="#s26">Le Coran, Livre d’Allah</a><a href="#s27">Comment le Qur’an est-il…</a><a href="#s28">Les lectures du Coran</a><a href="#s29">4 — La foi dans les…</a><a href="#s30">La foi en Muhammad</a><a href="#s31">S&#x27;agissant de…</a><a href="#s32">Croire en ses miracles</a><a href="#s33">Le Caractère du Prophète</a><a href="#s34">Le jour de la…</a><a href="#s35">Le souffle dans la…</a><a href="#s36">Le Rassemblement au jour…</a><a href="#s37">Les terreurs du jour de…</a><a href="#s38">La situation des gens…</a><a href="#s39">La situation des…</a><a href="#s40">La situation des gens…</a><a href="#s41">La dispute des gens de…</a><a href="#s42">L’intercession au jour…</a><a href="#s43">Le compte et la…</a><a href="#s44">Les différents comptes</a><a href="#s45">Sur quoi les serviteurs…</a><a href="#s46">La première chose pour…</a><a href="#s47">La distribution au…</a><a href="#s48">La Balance du jour du…</a><a href="#s49">LA FOI AU DESTIN De…</a><a href="#notes">Notes</a></nav>
 <main>
-<style>nav{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none}nav a{flex:0 0 auto}.ref{font-size:.75em;color:var(--mute);margin:-.4em 0 1em;text-align:right}.tw{overflow-x:auto}.tb{border-collapse:collapse;width:100%;font-size:.8em}.tb td{border:1px solid var(--line);padding:6px 8px;vertical-align:top}.tb td.a{font-family:Amiri,serif;font-size:1.15em}.sub2{font-weight:700;color:var(--acc);margin:.2em 0}</style>
+<style>.ref{font-size:.75em;color:var(--mute);margin:-.4em 0 1em;text-align:right}.tw{overflow-x:auto}.tb{border-collapse:collapse;width:100%;font-size:.8em}.tb td{border:1px solid var(--line);padding:6px 8px;vertical-align:top}.tb td.a{font-family:Amiri,serif;font-size:1.15em}.sub2{font-weight:700;color:var(--acc);margin:.2em 0}</style>
 <section id="intro" data-nav="Introduction">
 <h1>أُصُولُ الْإِيمَانِ</h1>
 <p class="sub">Les fondements de la foi : les piliers de l&#x27;islam et de la foi</p>
@@ -2088,26 +2088,64 @@ const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting)lin
 document.querySelectorAll('main section').forEach(x=>io.observe(x));
 }
 </script>
-<div class="appbar"><a class="ab" href="../index.html">← Toutes les fiches</a><button class="ab" id="mkapp" type="button">Créer l'appli</button></div>
+<div class="appbar"><a class="ab" id="toutes" href="../index.html">← Toutes les fiches</a></div>
 <dialog id="appdlg"><h2>Créer l'appli</h2>
-<p class="only-ios"><b>iPad / iPhone (Safari)</b> : touchez <b>Partager</b> <span aria-hidden="true">⬆︎</span>, puis <b>« Sur l'écran d'accueil »</b>, puis <b>Ajouter</b>.</p>
+<p class="only-ios"><b>iPad / iPhone (Safari)</b> : touchez <b>Partager</b>, puis <b>« Sur l'écran d'accueil »</b>, puis <b>Ajouter</b>.</p>
 <p class="only-and"><b>Android (Chrome)</b> : touchez le menu <b>⋮</b>, puis <b>« Ajouter à l'écran d'accueil »</b> ou <b>« Installer l'application »</b>.</p>
 <p>Ouvrez ensuite la fiche depuis son icône : elle fonctionne aussi <b>sans connexion</b>.</p>
 <form method="dialog"><button class="ab">Fermer</button></form></dialog>
 <style>
-.appbar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;max-width:var(--maxw,860px);margin:32px auto 120px;padding:0 20px}
+nav{flex-wrap:wrap!important;overflow:visible!important;transition:transform .25s ease,box-shadow .25s ease;will-change:transform}
+nav.hid{transform:translateY(calc(-100% - 2px))}
+nav a{flex:0 1 auto!important}
+nav .nb{flex:0 0 auto;font:700 14px/1 "Atkinson Hyperlegible",sans-serif;padding:6px 12px;min-height:38px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--acc);cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+nav .nb.or{background:#c8692a;border-color:#c8692a;color:#fff}
+nav .nb svg{width:16px;height:16px}
+.appbar{display:flex;justify-content:flex-start;gap:12px;max-width:var(--maxw,860px);margin:32px auto 120px;padding:0 20px}
 .ab{font:700 18px "Atkinson Hyperlegible",sans-serif;padding:12px 20px;border-radius:999px;border:1px solid var(--line);background:var(--tint);color:var(--acc);text-decoration:none;cursor:pointer;min-height:48px}
 #appdlg{max-width:520px;border:1px solid var(--line);border-radius:16px;background:var(--bg);color:var(--ink);font:20px/1.45 "Atkinson Hyperlegible",sans-serif;padding:24px}
 #appdlg::backdrop{background:rgba(0,0,0,.45)}#appdlg h2{margin-top:0;color:var(--acc)}
-@media (display-mode:standalone){#mkapp{display:none}}
+:fullscreen{overflow-y:auto}
 </style>
 <script>
 {
-let ev=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e});
+const nav=document.querySelector('nav');
+const inFrame=(()=>{try{return window.self!==window.top}catch(e){return true}})();
+const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
 const ios=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 const dlg=document.getElementById('appdlg');
 document.querySelectorAll(ios?'.only-and':'.only-ios').forEach(x=>x.remove());
-document.getElementById('mkapp').onclick=async()=>{if(ev){ev.prompt();try{await ev.userChoice}catch(e){}ev=null}else if(dlg.showModal)dlg.showModal();else alert(dlg.innerText)};
+if(inFrame)document.getElementById('toutes').style.display='none';
+const mk=(cls,html,fn)=>{const b=document.createElement('button');b.type='button';b.className='nb '+cls;b.innerHTML=html;b.onclick=fn;nav.insertBefore(b,nav.firstChild);return b};
+// bouton appli (orange)
+let ev=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e});
+if(!standalone){
+  mk('or',inFrame?'Ouvrir la fiche et créer l\'appli':'Créer l\'appli',async()=>{
+    if(inFrame){window.open(location.href,'_blank','noopener');return}
+    if(ev){ev.prompt();try{await ev.userChoice}catch(e){}ev=null}else if(dlg.showModal)dlg.showModal();else alert(dlg.innerText)});
+}
+// plein écran
+const de=document.documentElement;
+const fsOn=()=>document.fullscreenElement||document.webkitFullscreenElement;
+const canFs=document.fullscreenEnabled||document.webkitFullscreenEnabled;
+const ICON_IN='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
+const ICON_OUT='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>';
+if(canFs){
+  const fb=mk('',ICON_IN+'Plein écran',()=>{
+    if(fsOn()){(document.exitFullscreen||document.webkitExitFullscreen).call(document)}
+    else{(de.requestFullscreen||de.webkitRequestFullscreen).call(de)}});
+  const upd=()=>{fb.innerHTML=fsOn()?ICON_OUT+'Quitter':ICON_IN+'Plein écran';setTimeout(()=>dispatchEvent(new Event('resize')),50)};
+  document.addEventListener('fullscreenchange',upd);document.addEventListener('webkitfullscreenchange',upd);
+}
+{const o=nav.querySelector('.nb.or');if(o)nav.insertBefore(o,nav.firstChild)}
+// barre qui se cache en descendant, réapparaît en remontant
+let last=scrollY,acc=0;
+addEventListener('scroll',()=>{const y=scrollY,d=y-last;last=y;
+  if(y<80){nav.classList.remove('hid');acc=0;return}
+  acc=(Math.sign(d)===Math.sign(acc))?acc+d:d;
+  if(acc>24)nav.classList.add('hid');else if(acc<-24)nav.classList.remove('hid');
+},{passive:true});
+setTimeout(()=>dispatchEvent(new Event('resize')),100);
 if('serviceWorker' in navigator)navigator.serviceWorker.register('../sw.js').catch(()=>{});
 }
 </script>

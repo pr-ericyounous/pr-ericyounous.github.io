@@ -156,26 +156,64 @@ const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting)lin
 document.querySelectorAll('main section').forEach(x=>io.observe(x));
 }
 </script>
-<div class="appbar"><a class="ab" href="../index.html">← Toutes les fiches</a><button class="ab" id="mkapp" type="button">Créer l'appli</button></div>
+<div class="appbar"><a class="ab" id="toutes" href="../index.html">← Toutes les fiches</a></div>
 <dialog id="appdlg"><h2>Créer l'appli</h2>
-<p class="only-ios"><b>iPad / iPhone (Safari)</b> : touchez <b>Partager</b> <span aria-hidden="true">⬆︎</span>, puis <b>« Sur l'écran d'accueil »</b>, puis <b>Ajouter</b>.</p>
+<p class="only-ios"><b>iPad / iPhone (Safari)</b> : touchez <b>Partager</b>, puis <b>« Sur l'écran d'accueil »</b>, puis <b>Ajouter</b>.</p>
 <p class="only-and"><b>Android (Chrome)</b> : touchez le menu <b>⋮</b>, puis <b>« Ajouter à l'écran d'accueil »</b> ou <b>« Installer l'application »</b>.</p>
 <p>Ouvrez ensuite la fiche depuis son icône : elle fonctionne aussi <b>sans connexion</b>.</p>
 <form method="dialog"><button class="ab">Fermer</button></form></dialog>
 <style>
-.appbar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;max-width:var(--maxw,860px);margin:32px auto 120px;padding:0 20px}
+nav{flex-wrap:wrap!important;overflow:visible!important;transition:transform .25s ease,box-shadow .25s ease;will-change:transform}
+nav.hid{transform:translateY(calc(-100% - 2px))}
+nav a{flex:0 1 auto!important}
+nav .nb{flex:0 0 auto;font:700 14px/1 "Atkinson Hyperlegible",sans-serif;padding:6px 12px;min-height:38px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--acc);cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+nav .nb.or{background:#c8692a;border-color:#c8692a;color:#fff}
+nav .nb svg{width:16px;height:16px}
+.appbar{display:flex;justify-content:flex-start;gap:12px;max-width:var(--maxw,860px);margin:32px auto 120px;padding:0 20px}
 .ab{font:700 18px "Atkinson Hyperlegible",sans-serif;padding:12px 20px;border-radius:999px;border:1px solid var(--line);background:var(--tint);color:var(--acc);text-decoration:none;cursor:pointer;min-height:48px}
 #appdlg{max-width:520px;border:1px solid var(--line);border-radius:16px;background:var(--bg);color:var(--ink);font:20px/1.45 "Atkinson Hyperlegible",sans-serif;padding:24px}
 #appdlg::backdrop{background:rgba(0,0,0,.45)}#appdlg h2{margin-top:0;color:var(--acc)}
-@media (display-mode:standalone){#mkapp{display:none}}
+:fullscreen{overflow-y:auto}
 </style>
 <script>
 {
-let ev=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e});
+const nav=document.querySelector('nav');
+const inFrame=(()=>{try{return window.self!==window.top}catch(e){return true}})();
+const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
 const ios=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 const dlg=document.getElementById('appdlg');
 document.querySelectorAll(ios?'.only-and':'.only-ios').forEach(x=>x.remove());
-document.getElementById('mkapp').onclick=async()=>{if(ev){ev.prompt();try{await ev.userChoice}catch(e){}ev=null}else if(dlg.showModal)dlg.showModal();else alert(dlg.innerText)};
+if(inFrame)document.getElementById('toutes').style.display='none';
+const mk=(cls,html,fn)=>{const b=document.createElement('button');b.type='button';b.className='nb '+cls;b.innerHTML=html;b.onclick=fn;nav.insertBefore(b,nav.firstChild);return b};
+// bouton appli (orange)
+let ev=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e});
+if(!standalone){
+  mk('or',inFrame?'Ouvrir la fiche et créer l\'appli':'Créer l\'appli',async()=>{
+    if(inFrame){window.open(location.href,'_blank','noopener');return}
+    if(ev){ev.prompt();try{await ev.userChoice}catch(e){}ev=null}else if(dlg.showModal)dlg.showModal();else alert(dlg.innerText)});
+}
+// plein écran
+const de=document.documentElement;
+const fsOn=()=>document.fullscreenElement||document.webkitFullscreenElement;
+const canFs=document.fullscreenEnabled||document.webkitFullscreenEnabled;
+const ICON_IN='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
+const ICON_OUT='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>';
+if(canFs){
+  const fb=mk('',ICON_IN+'Plein écran',()=>{
+    if(fsOn()){(document.exitFullscreen||document.webkitExitFullscreen).call(document)}
+    else{(de.requestFullscreen||de.webkitRequestFullscreen).call(de)}});
+  const upd=()=>{fb.innerHTML=fsOn()?ICON_OUT+'Quitter':ICON_IN+'Plein écran';setTimeout(()=>dispatchEvent(new Event('resize')),50)};
+  document.addEventListener('fullscreenchange',upd);document.addEventListener('webkitfullscreenchange',upd);
+}
+{const o=nav.querySelector('.nb.or');if(o)nav.insertBefore(o,nav.firstChild)}
+// barre qui se cache en descendant, réapparaît en remontant
+let last=scrollY,acc=0;
+addEventListener('scroll',()=>{const y=scrollY,d=y-last;last=y;
+  if(y<80){nav.classList.remove('hid');acc=0;return}
+  acc=(Math.sign(d)===Math.sign(acc))?acc+d:d;
+  if(acc>24)nav.classList.add('hid');else if(acc<-24)nav.classList.remove('hid');
+},{passive:true});
+setTimeout(()=>dispatchEvent(new Event('resize')),100);
 if('serviceWorker' in navigator)navigator.serviceWorker.register('../sw.js').catch(()=>{});
 }
 </script>
