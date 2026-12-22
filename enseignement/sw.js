@@ -8,7 +8,7 @@ self.addEventListener('fetch',e=>{
   const html=e.request.mode==='navigate'||u.pathname.endsWith('.html')||u.pathname.endsWith('/');
   if(html){
     // réseau d'abord (toujours la dernière version), cache si hors ligne
-    e.respondWith(fetch(e.request).then(res=>{if(res.ok){const c=res.clone();caches.open(CACHE).then(x=>x.put(e.request,c))}return res})
+    e.respondWith(fetch(e.request,{cache:'no-cache'}).then(res=>{if(res.ok){const c=res.clone();caches.open(CACHE).then(x=>x.put(e.request,c))}return res})
       .catch(()=>caches.match(e.request,{ignoreSearch:true}).then(r=>r||caches.match('index.html'))));
     return;
   }
