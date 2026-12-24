@@ -39,6 +39,8 @@ ol.fr{padding-left:1.4em}ol.fr li::marker{font-weight:700}
 .zoom{position:fixed;right:14px;bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:6;display:flex;gap:8px}
 .zoom button{width:56px;height:56px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--acc);font:700 20px "Atkinson Hyperlegible",sans-serif;box-shadow:0 2px 10px rgba(0,0,0,.15);cursor:pointer}
 button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.ka{display:block;direction:rtl;text-align:right}
+.mam{background:var(--tint);border:2px solid var(--acc);border-radius:12px;padding:14px 18px;margin:18px 0;font-size:calc(21px*var(--s))}
 .deg{display:grid;gap:8px;margin:18px 0}
 .deg div{background:var(--tint);border-radius:10px;padding:12px 16px;border-left:6px solid var(--acc)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -53,18 +55,21 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset
 <link rel="icon" href="../icons/icon-192.png">
 </head>
 <body>
-<nav aria-label="Parties"><a href="#intro">Introduction</a><a href="#p1">Les ghuraba</a><a href="#p2">Ressenti</a><a href="#p3">Actions</a><a href="#p4">La chute</a><a href="#p5">Degrés</a><a href="#p6">Récompense</a><a href="#fin">Fin</a><a href="#notes">Notes</a></nav>
+<nav aria-label="Parties"><a href="#intro">Introduction</a><a href="#p1">Les ghuraba</a><a href="#p2">Actions</a><a href="#p3">Degrés</a><a href="#p4">Récompense</a><a href="#fin">Fin</a><a href="#notes">Notes</a></nav>
 <main>
 <section id="intro">
 <h1>طُوبَى لِلْغُرَبَاءِ</h1>
 <p class="sub">Les étrangers</p>
+<div class="mam"><b>El-Hajj Mamadou Diallo</b> <span class="a">الْحَاجُّ مَامَادُو جَالُّو</span> – <span class="a">رَحِمَهُ اللهُ</span><br>Prière funéraire (salat al-janaza) sur lui demain.</div>
 <h3>Être heureux ?</h3>
-<ul class="fr"><li>Être heureux, est-ce <b>être accepté</b> de tous et de toutes ?</li>
-<li>Être heureux, est-ce <b>faire comme les autres</b> ?</li>
-<li>Le Prophète ﷺ <b>est-il devenu étranger</b> parmi les siens ?</li></ul>
+<ul class="fr"><li>Être heureux, est-ce <b>être accepté</b> de tous et de toutes ?<span class="a ka">هَلِ السَّعَادَةُ أَنْ يَقْبَلَكَ الْجَمِيعُ؟</span></li>
+<li>Être heureux, est-ce <b>faire comme les autres</b> ?<span class="a ka">هَلِ السَّعَادَةُ أَنْ تَفْعَلَ كَمَا يَفْعَلُ النَّاسُ؟</span></li>
+<li>Le Prophète ﷺ <b>est-il devenu étranger</b> parmi les siens ?<span class="a ka">هَلْ صَارَ النَّبِيُّ ﷺ غَرِيبًا فِي قَوْمِهِ؟</span></li></ul>
+<p class="ar c">﴿وَإِن تُطِعۡ أَكۡثَرَ مَن فِي ٱلۡأَرۡضِ يُضِلُّوكَ عَن سَبِيلِ ٱللَّهِۚ إِن يَتَّبِعُونَ إِلَّا ٱلظَّنَّ وَإِنۡ هُمۡ إِلَّا يَخۡرُصُونَ﴾</p>
+<blockquote class="tr">« Si tu obéis à la plupart de ceux qui sont sur la terre, ils t'égareront du chemin d'Allah. Ils ne suivent que la conjecture, et ne font que des suppositions. »<cite>[Al-An'am, 6:116]</cite></blockquote>
 <h3>L'étrangeté des Sahaba à leur conversion</h3>
-<ul class="fr"><li>Rejetés de <b>leur société</b></li><li>Rejetés de <b>leurs familles</b></li><li>Rejetés de <b>leurs amis</b></li></ul>
-<p class="go">Des sacrifices… en échange de l'amour d'Allah.</p>
+<ul class="fr"><li>Rejetés de <b>leur société</b><span class="a ka">مَنْبُوذُونَ مِنْ مُجْتَمَعِهِمْ</span></li><li>Rejetés de <b>leurs familles</b><span class="a ka">مَنْبُوذُونَ مِنْ أَهْلِيهِمْ</span></li><li>Rejetés de <b>leurs amis</b><span class="a ka">مَنْبُوذُونَ مِنْ أَصْدِقَائِهِمْ</span></li></ul>
+<p class="go">Des sacrifices… en échange de l'amour d'Allah.<span class="a ka">تَضْحِيَاتٌ… فِي مُقَابِلِ مَحَبَّةِ اللهِ</span></p>
 <p class="lead">D'après Abou Hourayra <span class="a">أَبُو هُرَيْرَةَ</span>, le Prophète ﷺ a dit :</p>
 <p class="ar">«إِنَّ اللهَ إِذَا أَحَبَّ عَبْدًا دَعَا جِبْرِيلَ فَقَالَ: إِنِّي أُحِبُّ فُلَانًا فَأَحِبَّهُ، قَالَ: فَيُحِبُّهُ جِبْرِيلُ، ثُمَّ يُنَادِي فِي السَّمَاءِ فَيَقُولُ: إِنَّ اللهَ يُحِبُّ فُلَانًا فَأَحِبُّوهُ، فَيُحِبُّهُ أَهْلُ السَّمَاءِ، قَالَ: ثُمَّ يُوضَعُ لَهُ الْقَبُولُ فِي الْأَرْضِ»</p>
 <blockquote class="tr">« Quand Allah aime un serviteur, Il appelle Jibril et lui dit : “J'aime untel, aime-le.” Jibril l'aime alors, puis il proclame dans le ciel : “Allah aime untel, aimez-le.” Les habitants du ciel l'aiment, puis on lui accorde l'acceptation sur la terre. »<cite>[Muslim, 2637]</cite></blockquote>
@@ -91,20 +96,16 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset
 </section>
 
 <section id="p2">
-<h2><span class="n">2.</span> <span class="ah">شُعُورُ الْغُرَبَاءِ</span> <span class="fh">Le ressenti des étrangers</span></h2>
-<ul class="fr"><li>Ne pas être <b>à leur place</b></li>
-<li>Ne pas être <b>en harmonie</b> avec leur environnement</li>
-<li>Paraître étranges aux yeux de ceux qui les entourent : <b>les non-musulmans</b>, ou même <b>ceux qui se disent de l'islam</b></li></ul>
-</section>
-
-<section id="p3">
-<h2><span class="n">3.</span> <span class="ah">أَعْمَالُ الْغُرَبَاءِ</span> <span class="fh">Les actions des étrangers</span></h2>
+<h2><span class="n">2.</span> <span class="ah">أَعْمَالُ الْغُرَبَاءِ</span> <span class="fh">Les actions des étrangers</span></h2>
 <ul class="fr"><li>Ils <b>prient</b> quand les autres dorment ou délaissent</li>
 <li>Ils <b>étudient</b> quand les autres ignorent</li>
 <li>Ils <b>se préservent</b> quand les autres succombent</li>
 <li>Ils <b>jeûnent</b> quand les autres mangent</li>
 <li>Ils <b>subissent les railleries</b> et patientent pour Allah</li>
 <li>Ils <b>louent</b> leur maison quand les autres prennent des crédits illicites</li></ul>
+<p class="lead">'Abdallah ibn Mas'oud <span class="a">عَبْدُ اللهِ بْنُ مَسْعُودٍ</span> a dit :</p>
+<p class="ar">«يَنْبَغِي لِقَارِئِ الْقُرْآنِ أَنْ يُعْرَفَ بِلَيْلِهِ إِذَا النَّاسُ نَائِمُونَ، وَبِنَهَارِهِ إِذَا النَّاسُ مُفْطِرُونَ، وَبِبُكَائِهِ إِذَا النَّاسُ يَضْحَكُونَ، وَبِوَرَعِهِ إِذَا النَّاسُ يَخْلِطُونَ، وَبِصَمْتِهِ إِذَا النَّاسُ يَخُوضُونَ، وَبِخُشُوعِهِ إِذَا النَّاسُ يَخْتَالُونَ، وَبِحُزْنِهِ إِذَا النَّاسُ يَفْرَحُونَ»</p>
+<blockquote class="tr">« Le récitateur du Coran doit être reconnu à ses nuits quand les gens dorment, à ses journées de jeûne quand les gens mangent, à ses pleurs quand les gens rient, à son scrupule quand les gens mélangent tout, à son silence quand les gens se perdent en paroles, à son humilité quand les gens se pavanent, et à sa tristesse quand les gens se réjouissent. »<cite>[Ibn Abi Chayba, Al-Mousannaf, 38323 ; Ahmad, Az-Zouhd ; Abou Nou'aym, Al-Hilya, 1/129]</cite></blockquote>
 <h3>Comme un étranger, ou un voyageur</h3>
 <p class="lead">'Abdallah ibn 'Omar <span class="a">عَبْدُ اللهِ بْنُ عُمَرَ</span> raconte :</p>
 <p class="ar">«أَخَذَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِمَنْكِبِي فَقَالَ: كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ، أَوْ عَابِرُ سَبِيلٍ»</p>
@@ -113,55 +114,33 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset
 <p class="ar">«إِذَا أَمْسَيْتَ فَلَا تَنْتَظِرِ الصَّبَاحَ، وَإِذَا أَصْبَحْتَ فَلَا تَنْتَظِرِ الْمَسَاءَ، وَخُذْ مِنْ صِحَّتِكَ لِمَرَضِكَ، وَمِنْ حَيَاتِكَ لِمَوْتِكَ»</p>
 <blockquote class="tr">« Le soir venu, n'attends pas le matin ; le matin venu, n'attends pas le soir. Prends de ta santé pour ta maladie, et de ta vie pour ta mort. »<cite>[Al-Boukhari, 6416]</cite></blockquote>
 <h3>Étrangers aux principes de ce monde</h3>
-<ul class="fr"><li>Une économie injuste, fondée sur <b>l'intérêt</b> des banques</li>
-<li>Le <b>pillage</b> des ressources naturelles</li>
-<li>La <b>domination</b> des pays plus pauvres et le vol de leurs ressources</li>
-<li>La <b>vente d'armes</b></li>
-<li>La <b>pornographie</b></li></ul>
-<p class="ar c">﴿وَإِن تُطِعۡ أَكۡثَرَ مَن فِي ٱلۡأَرۡضِ يُضِلُّوكَ عَن سَبِيلِ ٱللَّهِۚ إِن يَتَّبِعُونَ إِلَّا ٱلظَّنَّ وَإِنۡ هُمۡ إِلَّا يَخۡرُصُونَ﴾</p>
-<blockquote class="tr">« Si tu obéis à la plupart de ceux qui sont sur la terre, ils t'égareront du chemin d'Allah. Ils ne suivent que la conjecture, et ne font que des suppositions. »<cite>[Al-An'am, 6:116]</cite></blockquote>
-<p class="go">Le nombre n'est pas une preuve. Mais tenir seul est lourd : alors, comment tombe-t-on ?</p>
+<ul class="fr"><li>Ce ne sont pas des gens qui <b>cherchent l'argent</b><span class="a ka">لَيْسُوا طُلَّابَ مَالٍ</span></li>
+<li>Ils cherchent à être <b>au service du Seigneur</b> de cet argent<span class="a ka">بَلْ يَسْعَوْنَ إِلَى خِدْمَةِ رَبِّ هَذَا الْمَالِ</span></li>
+<li>Et <b>au service des pauvres</b> et de <b>la cause d'Allah</b><span class="a ka">وَإِلَى خِدْمَةِ الْفُقَرَاءِ وَنُصْرَةِ سَبِيلِ اللهِ</span></li></ul>
 </section>
 
-<section id="p4">
-<h2><span class="n">4.</span> <span class="ah">مَتَى يَسْقُطُونَ؟</span> <span class="fh">Quand tombent-ils ?</span></h2>
-<ul class="fr"><li>Le <b>sentiment d'impuissance</b>, et l'ego qui réclame d'être <b>accepté et adulé</b></li>
-<li>Les <b>passions</b> s'y joignent, et l'on finit par succomber :</li></ul>
-<ol class="fr"><li>En disant : <b>« j'ai succombé »</b></li>
-<li>En disant : <b>« je n'avais pas compris »</b> : « l'islam est dans le cœur », « j'étais salafi », « j'étais dur »</li>
-<li>Par sa propre <b>ignorance</b></li>
-<li>En <b>suivant des innovateurs</b></li></ol>
-<h3>Les déformateurs</h3>
-<ul class="fr"><li>Ils appellent <b>à eux-mêmes</b> : ils se présentent comme la voie</li>
-<li>Ils disent toujours <b>avoir tout compris</b>, et ceux qui ne sont pas d'accord sont des idiots</li>
-<li><b>Regarde leurs vies</b> : c'est la plus grande preuve de là où mène leur chemin. Dévorés par l'ambition, l'amour de l'argent, les passions</li></ul>
-<h3>Si nous cessons d'être des étrangers, Allah nous remplace</h3>
-<p class="ar c">﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ مَن يَرۡتَدَّ مِنكُمۡ عَن دِينِهِۦ فَسَوۡفَ يَأۡتِي ٱللَّهُ بِقَوۡمٍ يُحِبُّهُمۡ وَيُحِبُّونَهُۥٓ أَذِلَّةٍ عَلَى ٱلۡمُؤۡمِنِينَ أَعِزَّةٍ عَلَى ٱلۡكَٰفِرِينَ يُجَٰهِدُونَ فِي سَبِيلِ ٱللَّهِ وَلَا يَخَافُونَ لَوۡمَةَ لَآئِمٍۚ﴾</p>
-<blockquote class="tr">« Ô vous qui croyez ! Quiconque parmi vous renie sa religion, Allah fera venir un peuple qu'Il aime et qui L'aime, humble envers les croyants, fier face aux mécréants, qui lutte dans le chemin d'Allah et <b>ne craint le blâme d'aucun blâmeur</b>. »<cite>[Al-Ma'ida, 5:54 – extrait]</cite></blockquote>
-</section>
-
-<section id="p5">
-<h2><span class="n">5.</span> <span class="ah">مَرَاتِبُ الْغُرْبَةِ</span> <span class="fh">Les degrés de l'étrangeté</span></h2>
+<section id="p3">
+<h2><span class="n">3.</span> <span class="ah">مَرَاتِبُ الْغُرْبَةِ</span> <span class="fh">Les degrés de l'étrangeté</span></h2>
 <p class="lead">Ibn al-Qayyim <span class="a">ابْنُ الْقَيِّمِ</span> dit :</p>
 <p class="ar">«فَأَهْلُ الْإِسْلَامِ فِي النَّاسِ غُرَبَاءُ، وَالْمُؤْمِنُونَ فِي أَهْلِ الْإِسْلَامِ غُرَبَاءُ، وَأَهْلُ الْعِلْمِ فِي الْمُؤْمِنِينَ غُرَبَاءُ، وَأَهْلُ السُّنَّةِ الَّذِينَ يُمَيِّزُونَهَا مِنَ الْأَهْوَاءِ وَالْبِدَعِ فِيهِمْ غُرَبَاءُ»</p>
 <blockquote class="tr">« Les musulmans sont des étrangers parmi les hommes ; les croyants, des étrangers parmi les musulmans ; les savants, des étrangers parmi les croyants ; et les gens de la Sunna, qui la distinguent des passions et des innovations, sont des étrangers parmi eux. »<cite>[Madarij as-Salikin, 3/195-196]</cite></blockquote>
-<div class="deg"><div>Les <b>musulmans</b> parmi les hommes</div><div>Les <b>vrais croyants</b> parmi les musulmans</div><div>Les <b>savants</b> parmi les croyants</div><div>Les <b>gens de la Sunna</b> parmi eux</div></div>
+<div class="deg"><div>Les <b>musulmans</b> parmi les hommes<span class="a ka">الْمُسْلِمُونَ فِي النَّاسِ</span></div><div>Les <b>vrais croyants</b> parmi les musulmans<span class="a ka">الْمُؤْمِنُونَ فِي الْمُسْلِمِينَ</span></div><div>Les <b>savants</b> parmi les croyants<span class="a ka">الْعُلَمَاءُ فِي الْمُؤْمِنِينَ</span></div><div>Les <b>gens de la Sunna</b> parmi eux<span class="a ka">أَهْلُ السُّنَّةِ فِيهِمْ</span></div></div>
 <p class="lead">Et il ajoute :</p>
 <p class="ar">«وَالدَّاعُونَ إِلَيْهَا الصَّابِرُونَ عَلَى أَذَى الْمُخَالِفِينَ لَهُمْ أَشَدُّ هَؤُلَاءِ غُرْبَةً، وَلَكِنَّ هَؤُلَاءِ هُمْ أَهْلُ اللهِ حَقًّا، فَلَا غُرْبَةَ عَلَيْهِمْ»</p>
 <blockquote class="tr">« Ceux qui y appellent, en patientant face au mal de leurs opposants, sont les plus étrangers de tous. Mais ce sont eux, en vérité, les gens d'Allah : il n'y a donc pas d'étrangeté sur eux. »<cite>[Madarij as-Salikin, 3/196]</cite></blockquote>
-<h3>Étrangers par…</h3>
-<ul class="fr"><li>leur <b>croyance</b></li><li>leur <b>compréhension du monde</b> : les Noms et Attributs d'Allah</li><li>leurs <b>actes d'adoration</b></li><li>leur <b>comportement</b></li></ul>
-<ul class="fr"><li>Cette étrangeté ne cause <b>aucun mécontentement</b> à celui qui la vit</li></ul>
+<h3>Étrangers par… <span class="a">غُرَبَاءُ فِي…</span></h3>
+<ul class="fr"><li>leur <b>croyance</b><span class="a ka">عَقِيدَتِهِمْ</span></li><li>leur <b>compréhension du monde</b> : les Noms et Attributs d'Allah<span class="a ka">فَهْمِهِمْ لِلْعَالَمِ</span></li><li>leurs <b>actes d'adoration</b><span class="a ka">عِبَادَاتِهِمْ</span></li><li>leur <b>comportement</b><span class="a ka">سُلُوكِهِمْ</span></li></ul>
+<ul class="fr"><li>Cette étrangeté ne cause <b>aucun mécontentement</b> à celui qui la vit<span class="a ka">وَهَذِهِ الْغُرْبَةُ لَا وَحْشَةَ عَلَى صَاحِبِهَا</span></li></ul>
 <h3>Al-Hasan al-Basri</h3>
 <p class="lead">Al-Hasan al-Basri <span class="a">الْحَسَنُ الْبَصْرِيُّ</span> a dit :</p>
 <p class="ar">«الْمُؤْمِنُ فِي الدُّنْيَا كَالْغَرِيبِ، لَا يَجْزَعُ مِنْ ذُلِّهَا، وَلَا يُنَافِسُ فِي عِزِّهَا، لِلنَّاسِ حَالٌ وَلَهُ حَالٌ، النَّاسُ مِنْهُ فِي رَاحَةٍ، وَنَفْسُهُ مِنْهُ فِي شُغُلٍ»</p>
 <blockquote class="tr">« Le croyant, dans ce monde, est comme un étranger : il ne s'inquiète pas de l'humiliation qu'on y subit et ne rivalise pas pour sa gloire. Les gens ont leur état, il a le sien. Les gens sont tranquilles avec lui, et son âme, elle, est occupée par lui. »<cite>[Ibn Abi ad-Dounya, Mouhasabat an-Nafs ; cité aussi par Ibn Rajab, Jami' al-'Ouloum wa al-Hikam, hadith 40]</cite></blockquote>
 </section>
 
-<section id="p6">
-<h2><span class="n">6.</span> <span class="ah">أَجْرُ الْغُرَبَاءِ</span> <span class="fh">Leur caractéristique et leur récompense</span></h2>
-<ul class="fr"><li>Ils <b>s'accrochent à la Sunna</b> du Messager ﷺ, même quand les gens l'abandonnent</li>
-<li>Ils <b>s'accrochent au tawhid</b>, quoi qu'il arrive</li></ul>
+<section id="p4">
+<h2><span class="n">4.</span> <span class="ah">أَجْرُ الْغُرَبَاءِ</span> <span class="fh">Leur caractéristique et leur récompense</span></h2>
+<ul class="fr"><li>Ils <b>s'accrochent à la Sunna</b> du Messager ﷺ, même quand les gens l'abandonnent<span class="a ka">يَتَمَسَّكُونَ بِالسُّنَّةِ وَإِنْ تَرَكَهَا النَّاسُ</span></li>
+<li>Ils <b>s'accrochent au tawhid</b>, quoi qu'il arrive<span class="a ka">يَتَمَسَّكُونَ بِالتَّوْحِيدِ مَهْمَا حَدَثَ</span></li></ul>
 <h3>« Occupez-vous de vous-mêmes » ?</h3>
 <p class="ar c">﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ عَلَيۡكُمۡ أَنفُسَكُمۡۖ لَا يَضُرُّكُم مَّن ضَلَّ إِذَا ٱهۡتَدَيۡتُمۡۚ﴾</p>
 <blockquote class="tr">« Ô vous qui croyez ! Occupez-vous de vous-mêmes. Celui qui s'égare ne vous nuira pas si vous, vous êtes bien guidés. »<cite>[Al-Ma'ida, 5:105 – extrait]</cite></blockquote>
@@ -186,17 +165,21 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset
 
 <section id="fin">
 <h2 class="k2"><span class="ah">فَطُوبَى لِلْغُرَبَاءِ</span> <span class="fh">Conclusion</span></h2>
-<h3>Tu seras étranger dans…</h3>
-<ul class="fr"><li><b>Ta croyance</b> : Allah est au centre</li>
-<li><b>Ton comportement</b> : le Prophète ﷺ est au centre</li>
-<li><b>Ta construction intellectuelle</b> : le Coran est au centre</li>
-<li><b>Tes paroles</b> : le dhikr est ton refrain</li>
-<li><b>Tes loisirs</b> : l'islam est ton filtre</li>
-<li><b>Tes choix</b> dans ton couple et pour tes enfants</li>
-<li><b>Ta façon de gagner de l'argent</b></li></ul>
+<h3>Tu seras étranger dans… <span class="a">سَتَكُونُ غَرِيبًا…</span></h3>
+<ul class="fr"><li><b>Ta croyance</b> : Allah est au centre<span class="a ka">فِي عَقِيدَتِكَ: اللهُ هُوَ الْمِحْوَرُ</span></li>
+<li><b>Ton comportement</b> : le Prophète ﷺ est au centre<span class="a ka">فِي سُلُوكِكَ: النَّبِيُّ ﷺ هُوَ الْمِحْوَرُ</span></li>
+<li><b>Ta construction intellectuelle</b> : le Coran est au centre<span class="a ka">فِي بِنَائِكَ الْفِكْرِيِّ: الْقُرْآنُ هُوَ الْمِحْوَرُ</span></li>
+<li><b>Tes paroles</b> : le dhikr est ton refrain<span class="a ka">فِي كَلَامِكَ: الذِّكْرُ لَازِمَتُكَ</span></li>
+<li><b>Tes loisirs</b> : l'islam est ton filtre<span class="a ka">فِي تَرْفِيهِكَ: الْإِسْلَامُ مِيزَانُكَ</span></li>
+<li><b>Tes choix</b> dans ton couple et pour tes enfants<span class="a ka">فِي اخْتِيَارَاتِكَ مَعَ زَوْجِكَ وَلِأَوْلَادِكَ</span></li>
+<li><b>Ta façon de gagner de l'argent</b><span class="a ka">فِي طَرِيقَةِ كَسْبِكَ لِلْمَالِ</span></li></ul>
 <p class="ar">«بَدَأَ الْإِسْلَامُ غَرِيبًا، وَسَيَعُودُ كَمَا بَدَأَ غَرِيبًا، فَطُوبَى لِلْغُرَبَاءِ»</p>
 <blockquote class="tr">« L'islam a commencé étranger, et il redeviendra étranger comme il a commencé. Heureux soient les étrangers ! »<cite>[Muslim, 145]</cite></blockquote>
-<p class="go">On ne cherche pas à être accepté par les gens. On cherche à être aimé au ciel.</p>
+<p class="go">On ne cherche pas à être accepté par les gens. On cherche à être aimé au ciel.<span class="a ka">لَا نَطْلُبُ قَبُولَ النَّاسِ، بَلْ نَطْلُبُ أَنْ نُحَبَّ فِي السَّمَاءِ</span></p>
+<div class="mam"><b>El-Hajj Mamadou Diallo</b> <span class="a">الْحَاجُّ مَامَادُو جَالُّو</span> – <span class="a">رَحِمَهُ اللهُ</span><br>Prière funéraire sur lui demain.</div>
+<p class="ar">«اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ، وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الْأَبْيَضَ مِنَ الدَّنَسِ»</p>
+<blockquote class="tr">« Ô Allah, pardonne-lui et fais-lui miséricorde, préserve-le et efface ses fautes, honore son accueil et élargis sa demeure, lave-le avec l'eau, la neige et la grêle, et purifie-le des péchés comme on purifie le vêtement blanc de la saleté. »<cite>[Muslim, 963 – invocation du Prophète ﷺ sur un mort]</cite></blockquote>
+
 </section>
 
 <section id="notes">
@@ -207,6 +190,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset
 <li><b>Hadith d'Abou Tha'laba</b> (« occupez-vous de vous-mêmes… récompense de cinquante d'entre vous ») : Abou Dawoud 4341, At-Tirmidhi 3058 (hasan gharib). <b>Faible</b> pour Al-Albani (Ad-Da'ifa 1025), hasan pour Al-Arna'out. Seule la partie « la récompense de cinquante d'entre vous » est authentique par ses témoins (Sahih at-Targhib 3172). Gardé, avec la mention ; les hadiths d'Anas et d'Ibn Mas'oud sont ajoutés à côté</li>
 <li><b>Hadith d'Anas</b> (braise) : At-Tirmidhi le juge gharib (son rapporteur 'Omar ibn Chakir est faible) ; Al-Albani l'authentifie par ses témoins</li>
 <li><b>Al-Hasan al-Basri</b> : la source dit « son âme est occupée » (<span class="a">فِي شُغُلٍ</span>) ; ta traduction « tourmenté / fatigué » vient d'une version avec <span class="a">فِي تَعَبٍ</span> que je n'ai pas retrouvée avec sa source. Ta phrase « les gens ont une bonne opinion de lui » ne figure pas dans le texte arabe trouvé</li>
+<li><b>Version khotba (24/12/2026)</b> : retirés le ressenti des étrangers, l'ancien contenu « principes de ce monde » et « Quand tombent-ils ? » ; ajoutés le verset 6:116 au début, la parole d'Ibn Mas'oud (reprise du séminaire Ayat al-Koursi ; chaîne interrompue : Al-Mousayyab ibn Rafi' n'a pas entendu Ibn Mas'oud, selon le tahqiq d'Ibn Abi Chayba), les mots-clés en arabe, El-Hajj Mamadou Diallo et l'invocation de Muslim 963. Le nom en arabe « مَامَادُو جَالُّو » est une transcription : à corriger si la famille l'écrit autrement</li>
 <li><b>Ajouts</b> : la suite du hadith de Jibril, la parole d'Ibn 'Omar, la suite d'Ibn al-Qayyim, l'explication d'Abou Bakr (5:105), le verset 6:116 en entier</li></ul>
 </section>
 </main>
