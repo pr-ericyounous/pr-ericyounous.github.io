@@ -1,0 +1,30 @@
+{
+ "name": "Noms d'Allah – Le Détenteur de la Majesté et de la Munificence",
+ "short_name": "Le Détenteur de la Majesté…",
+ "lang": "fr",
+ "dir": "auto",
+ "start_url": "./noms-dhul-jalali-wal-ikram.html",
+ "scope": "./noms-dhul-jalali-wal-ikram.html",
+ "id": "./noms-dhul-jalali-wal-ikram.html",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#7d1d2c",
+ "icons": [
+  {
+   "src": "../icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "../icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "../icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
