@@ -1,0 +1,30 @@
+{
+ "name": "Conférence – Les étrangers",
+ "short_name": "Les étrangers",
+ "lang": "fr",
+ "dir": "auto",
+ "start_url": "./les-etrangers-conference.html",
+ "scope": "./les-etrangers-conference.html",
+ "id": "./les-etrangers-conference.html",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#7d1d2c",
+ "icons": [
+  {
+   "src": "../icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "../icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "../icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
