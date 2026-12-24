@@ -1,0 +1,30 @@
+{
+ "name": "Conférence – Sourate An-Nas (114)",
+ "short_name": "Sourate An-Nas (114)",
+ "lang": "fr",
+ "dir": "auto",
+ "start_url": "./sourate-an-nas.html",
+ "scope": "./sourate-an-nas.html",
+ "id": "./sourate-an-nas.html",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#7d1d2c",
+ "icons": [
+  {
+   "src": "../icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "../icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "../icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
